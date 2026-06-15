@@ -1,0 +1,1 @@
+UPDATE users SET password = '$2a$10$6WwXq3xPZOtXk8tZ2FIeaORqmNpwYXhb51Hs7jyHWOriJQt2W5QDO' WHERE email = 'admin@library.com';
